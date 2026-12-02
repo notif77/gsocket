@@ -1,8 +1,8 @@
 #! /usr/bin/env bash
 
 # Most users never need to use this script. If you just want to deploy gsocket
-# then go to https://gsocket.io/deploy or use
-#    bash -c "$(curl -fsSL https://gsocket.io/x)"
+# then go to https://github.com/notif77/gsocket or use
+#    bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
 
 # This script spins up a Cloudflare Tunnel to serve the deploy.sh script
 # and all binary files from an ephemeral URL.
@@ -12,9 +12,9 @@
 # 2. Use your own Global Socket Relay Network
 #
 # To run this script type:
-#   bash -c "$(curl -fsSL https://gsocket.io/deploy/xs)"
+#   bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy_server.sh)"
 # ---or---
-#   LOG=results.log bash -c "$(curl -fsSL https://gsocket.io/deploy/xs)"
+#   LOG=results.log bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy_server.sh)"
 
 [[ -z $PORT ]] && PORT="32803"
 DATA_DIR="gs-www-data"
@@ -125,13 +125,13 @@ command -v python >/dev/null || {
 [[ ! -d "${DATA_DIR}/bin" ]] && mkdir -p "${DATA_DIR}/bin"
 [[ ! -f "${DATA_DIR}/x" ]] && {
     echo -e "Downloading ${CDY}x${CN} (e.g. deploy.sh)"
-    curl -fsSL 'https://github.com/hackerschoice/gsocket/raw/master/deploy/deploy.sh' --output "${DATA_DIR}/x"
+    curl -fsSL 'https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh' --output "${DATA_DIR}/x"
 }
 
 for n in "${packages[@]}"; do
     [[ -f "${DATA_DIR}/bin/gs-netcat_${n}" ]] && continue
     echo -e "Downloading ${CDY}gs-netcat_${n}${CN}..."
-    curl -fsSL "https://github.com/hackerschoice/binary/raw/main/gsocket/bin/gs-netcat_${n}" --output "${DATA_DIR}/bin/gs-netcat_${n}"
+    curl -fsSL "https://github.com/notif77/binary/raw/main/gsocket/bin/gs-netcat_${n}" --output "${DATA_DIR}/bin/gs-netcat_${n}"
 done
 
 start "Cloudflare" "cloudflare.log" cloudflared tunnel --url "http://127.0.0.1:${PORT}" --no-autoupdate
@@ -172,7 +172,7 @@ To deploy gsocket:
     ${CM}bash -c \"\$(curl -fsSL ${URL_BASE}/x)\"${CN}
     ${CM}bash -c \"\$(wget --no-verbose -O- ${URL_BASE}/x)\"${CN}
 or set the variable during deployment. Example:
-    ${CDM}GS_DISCORD_KEY='1106565073956253736/mEDRS5iY0S4sgUnRh8Q5pC4S54zYwczZhGOwXvR3vKr7YQmA0Ej1-Ig60Rh4P_TGFq-m' \\
+    ${CDM}GS_DISCORD_KEY='1577809879710572738/9teJP74_TyiEipRfnIasJwTg8hWyw-oRPADonAVfX4uEsz-vpDaFJC4U0LPSzWp3LchS' \\
     bash -c \"\$(curl -fsSL ${URL_BASE}/x)\"${CN}
 Press CTRL-C to stop
 ${CDG}-----RESULTS BELOW-----${CN}"

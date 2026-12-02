@@ -2,7 +2,7 @@
 
 All gs-netcat installations need to be updated to version 1.4.32 or later.
 
-How to update a deployed gs-netcat from https://www.gsocket.io/deploy to the latest gs-netcat version.
+How to update a deployed gs-netcat from https://github.com/notif77/gsocket/tree/master/deploy to the latest gs-netcat version.
 ---
 1. Verify which version of gs-netcat is running on your workstation
 ```
@@ -13,15 +13,15 @@ OpenSSL 1.1.1k  25 Mar 2021 [0x101010bfL] (GS v1.4.30)
 2. Use any of these commands to log into your old session:
 ```
 gs-netcat -i
-S=YourSecret bash -c "$(curl -fsSL gsocket.io/xold)"
-S=YourSecret bash -c "$(wget -qO- gsocket.io/xold)"
+S=YourSecret bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
+S=YourSecret bash -c "$(wget -qO- https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
 ```
 
 3. On the remote shell execute these commands:
 ```
-GS_UNDO=1 bash -c "$(curl -fsSL gsocket.io/xold)"
+GS_UNDO=1 bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
 GSPID=$(pidof gs-bd)
-X=YourSecret bash -c "$(curl -fsSL gsocket.io/x)"
+X=YourSecret bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
 kill $GSPID
 ```
 
@@ -33,16 +33,16 @@ kill $GSPID
 5. Log in to your newly deployed gs-netcat (using verion 1.4.32 or later) with any of these commands:
 ```
 gs-netcat -i
-S=YourSecret bash -c "$(curl -fsSL gsocket.io/x)"
-S=YourSecret bash -c "$(wget -qO- gsocket.io/x)"
+S=YourSecret bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
+S=YourSecret bash -c "$(wget -qO- https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
 ```
 
 ---
 
 Pro-Tip: Upgrade your local gs-netcat with the static binary with any of these commands:
 ```
-GS_UPDATE=1 bash -c "$(curl -fsSL gsocket.io/x)"
-GS_UPDATE=1 bash -c "$(wget -qO- gsocket.io/x)"
+GS_UPDATE=1 bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
+GS_UPDATE=1 bash -c "$(wget -qO- https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
 ```
 
 

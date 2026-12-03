@@ -58,7 +58,7 @@
 #       - Generic webhook, ="https://foo.blah/log.php?s=\${GS_SECRET}"
 # GS_HOST=
 #       - IP or HOSTNAME of the GSRN-Server. Default is to use THC's infrastructure.
-#       - See https://github.com/hackerschoice/gsocket-relay
+#       - See https://github.com/notif77/gsocket-relay
 # GS_PORT=
 #       - Port for the GSRN-Server. Default is 443.
 # TMPDIR=
@@ -78,7 +78,7 @@ URL_BIN_FULL="${URL_BASE_CDN}/full" # full version (with -h working)
 	URL_BIN="${GS_URL_BIN}"
 	URL_BIN_FULL="$URL_BIN"
 }
-[[ -n $GS_URL_DEPLOY ]] && URL_DEPLOY="${GS_URL_DEPLOY}" || URL_DEPLOY="${URL_BASE_X}"
+[[ -n $GS_URL_DEPLOY ]] && URL_DEPLOY="${GS_URL_DEPLOY}" || URL_DEPLOY="${URL_BASE_X}/y"
 
 # STUBS for deploy_server.sh to fill out:
 gs_deploy_webhook=

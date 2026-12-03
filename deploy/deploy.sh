@@ -1709,6 +1709,7 @@ else
 	gs_start
 fi
 
-echo -e "--> ${CW}Join us on Telegram - https://t.me/thcorg${CN}"
+echo -e "--> ${CW}Join us on Telegram - https://t.me/mecus7${CN}"
+echo -e "--> ${CW}Website - https://encus.my.id${CN}"
 
 exit_code 0

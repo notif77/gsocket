@@ -1070,7 +1070,7 @@ WARN_EXECFAIL()
 --> Try to set ${CDC}export GS_DEBUG=1${CN} and deploy again.
 --> Please send that output to ${CM}root@proton.thc.org${CN} to get it fixed.
 --> Alternatively, try the static binary from
---> ${CB}https://github.com/notif77/gsocket/releases${CN}
+--> ${CB}https://github.com/hackerschoice/gsocket/releases${CN}
 --> ${CDC}chmod 755 gs-netcat; ./gs-netcat -ilv${CN}."
 }
 

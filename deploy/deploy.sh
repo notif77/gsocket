@@ -8,11 +8,11 @@
 #   $ bash -c "$(curl -fsSL https://gsocket.io/x)"
 #
 # Connect
-#   $ S=MySecret bash -c "$(curl -fsSL https://gsocket.io/x)""
+#   $ S=MySecret bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)""
 # Pre-set a secret:
-#   $ X=MySecret bash -c "$(curl -fsSL https://gsocket.io/x)"
+#   $ X=MySecret bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
 # Uninstall
-#   $ GS_UNDO=1 bash -c" $(curl -fsSL https://gsocket.io/x)"
+#   $ GS_UNDO=1 bash -c" $(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
 #
 # Other variables:
 # GS_DEBUG=1
@@ -58,7 +58,7 @@
 #       - Generic webhook, ="https://foo.blah/log.php?s=\${GS_SECRET}"
 # GS_HOST=
 #       - IP or HOSTNAME of the GSRN-Server. Default is to use THC's infrastructure.
-#       - See https://github.com/notif77/gsocket-relay
+#       - See https://github.com/hackerschoice/gsocket-relay
 # GS_PORT=
 #       - Port for the GSRN-Server. Default is 443.
 # TMPDIR=

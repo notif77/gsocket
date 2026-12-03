@@ -65,7 +65,7 @@
 #       - Guess what...
 # Global Defines
 URL_BASE_CDN=""
-URL_BASE_X="https://github.com/notif77/gsocket-relay/tree/main/deploy"
+URL_BASE_X="https://github.com/notif77/binary/tree/refs/heads/main/gsocket"
 URL_BASE_CDN=""
 URL_BASE_X="https://github.com/notif77/binary/tree/refs/heads/main/gsocket"
 [[ -n $GS_URL_BASE ]] && {

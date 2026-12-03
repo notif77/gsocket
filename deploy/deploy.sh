@@ -5,7 +5,7 @@
 # See https://www.gsocket.io/deploy/ for examples.
 #
 # This script is typically invoked like this as root or non-root user:
-#   $ bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
+#   $ bash -c "$(curl -fsSL https://gsocket.io/x)"
 #
 # Connect
 #   $ S=MySecret bash -c "$(curl -fsSL https://gsocket.io/x)""
@@ -66,8 +66,8 @@
 # Global Defines
 URL_BASE_CDN="https://cdn.gsocket.io"
 URL_BASE_X="https://gsocket.io"
-URL_BASE_CDN="https://github.com/notif77/gsocket.io/raw/refs/heads/gh-pages"
-URL_BASE_X="https://github.com/notif77/binary/raw/refs/heads/main/gsocket"
+URL_BASE_CDN="https://github.com/hackerschoice/gsocket.io/raw/refs/heads/gh-pages"
+URL_BASE_X="https://github.com/hackerschoice/binary/raw/refs/heads/main/gsocket"
 [[ -n $GS_URL_BASE ]] && {
 	URL_BASE_CDN="${GS_URL_BASE}"
 	URL_BASE_X="${GS_URL_BASE}"
@@ -1709,6 +1709,6 @@ else
 	gs_start
 fi
 
-echo -e "--> ${CW}Join us on Telegram - https://t.me/mecus7${CN}"
+echo -e "--> ${CW}Join us on Telegram - https://t.me/thcorg${CN}"
 
 exit_code 0

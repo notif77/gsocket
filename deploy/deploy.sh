@@ -5,7 +5,7 @@
 # See https://github.com/notif77/gsocket for examples.
 #
 # This script is typically invoked like this as root or non-root user:
-#   $ bash -c "$(curl -fsSL https://gsocket.io/x)"
+#   $ bash -c "$(curl -fsSL https://github.com/notif77/gsocket/blob/master/deploy/deploy.sh)"
 #
 # Connect
 #   $ S=MySecret bash -c "$(curl -fsSL https://github.com/notif77/gsocket/blob/master/deploy/deploy.sh)""

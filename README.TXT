@@ -1,4 +1,4 @@
-Pasang gsocket Dengan Curl :
+GSOCKET DENGAN CURL :
 (1) Install netcat
 sudo apt install gsocket -y
 
@@ -14,7 +14,7 @@ S="ExampleSecretChangeMe" bash -c "$(curl -fsSL https://raw.githubusercontent.co
 (5) Access gsocket Secret
 gs-netcat -s "MasukanSecret" -i
 
-Pasang gsocket dengan Wget : 
+GSOCKET DENGAN WGET :
 (1) Install netcat
 sudo apt install gsocket -y
 

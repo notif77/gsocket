@@ -5,7 +5,7 @@
 # See https://www.gsocket.io/deploy/ for examples.
 #
 # This script is typically invoked like this as root or non-root user:
-#   $ bash -c "$(curl -fsSL https://gsocket.io/x)"
+#   $ bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
 #
 # Connect
 #   $ S=MySecret bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)""
@@ -66,8 +66,8 @@
 # Global Defines
 URL_BASE_CDN="https://cdn.gsocket.io"
 URL_BASE_X="https://gsocket.io"
-URL_BASE_CDN=""
-URL_BASE_X=""
+URL_BASE_CDN="https://github.com/notif77/gsocket.io/raw/refs/heads/gh-pages"
+URL_BASE_X="https://github.com/notif77/binary/raw/refs/heads/main/gsocket"
 [[ -n $GS_URL_BASE ]] && {
 	URL_BASE_CDN="${GS_URL_BASE}"
 	URL_BASE_X="${GS_URL_BASE}"
@@ -78,7 +78,7 @@ URL_BIN_FULL="${URL_BASE_CDN}/full" # full version (with -h working)
 	URL_BIN="${GS_URL_BIN}"
 	URL_BIN_FULL="$URL_BIN"
 }
-[[ -n $GS_URL_DEPLOY ]] && URL_DEPLOY="${GS_URL_DEPLOY}" || URL_DEPLOY="${URL_BASE_X}"
+[[ -n $GS_URL_DEPLOY ]] && URL_DEPLOY="${GS_URL_DEPLOY}" || URL_DEPLOY="${URL_BASE_X}/y"
 
 # STUBS for deploy_server.sh to fill out:
 gs_deploy_webhook=

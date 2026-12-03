@@ -9,6 +9,10 @@
 #
 # Connect
 #   $ S=MySecret bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)""
+# Pre-set a secret:
+#   $ X=MySecret bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
+# Uninstall
+#   $ GS_UNDO=1 bash -c" $(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
 #
 # Other variables:
 # GS_DEBUG=1

@@ -47,13 +47,13 @@
 # GS_DL=wget
 #       - Command to use for download. =wget or =curl.
 # GS_TG_TOKEN=
-#       - Telegram Bot ID, =5794110125:AAFDNb...
+#       - Telegram Bot ID, =...
 # GS_TG_CHATID=
-#       - Telegram Chat ID, =-8834838...
+#       - Telegram Chat ID, =-...
 # GS_DISCORD_KEY=
-#       - Discord API key, ="1106565073956253736/mEDRS5iY0S4sgUnRh8Q5pC4S54zYwczZhGOwXvR3vKr7YQmA0Ej1-Ig60Rh4P_TGFq-m"
+#       - Discord API key, =""
 # GS_WEBHOOK_KEY=
-#       - https://webhook.site key, ="dc3c1af9-ea3d-4401-9158-eb6dda735276"
+#       - https://webhook.site key, =""
 # GS_WEBHOOK=
 #       - Generic webhook, ="https://foo.blah/log.php?s=\${GS_SECRET}"
 # GS_HOST=
@@ -67,7 +67,7 @@
 URL_BASE_CDN="https://cdn.gsocket.io"
 URL_BASE_X="https://gsocket.io"
 URL_BASE_CDN="https://github.com/hackerschoice/gsocket.io/raw/refs/heads/gh-pages"
-URL_BASE_X="https://github.com/notif77/binary/raw/refs/heads/main/gsocket"
+URL_BASE_X="https://github.com/hackerschoice/binary/raw/refs/heads/main/gsocket"
 [[ -n $GS_URL_BASE ]] && {
 	URL_BASE_CDN="${GS_URL_BASE}"
 	URL_BASE_X="${GS_URL_BASE}"

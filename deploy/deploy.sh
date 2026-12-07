@@ -33,7 +33,7 @@
 #       - Force architecutre to a specific package (for testing purpose only)
 # GS_PREFIX=
 #		- Use 'path' instead of '/' (needed for packaging/testing)
-# GS_URL_BASE=https://gsocket.io
+# GS_URL_BASE=https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh
 #		- Specify URL of static binaries
 # GS_URL_BIN=
 #		- Specify URL of static binaries, defaults to https://${GS_URL_BASE}/bin
@@ -64,7 +64,8 @@
 # TMPDIR=
 #       - Guess what...
 # Global Defines
-
+URL_BASE_CDN="https://cdn.gsocket.io"
+URL_BASE_X="https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh"
 URL_BASE_CDN="https://github.com/notif77/gsocket.io/raw/refs/heads/gh-pages"
 URL_BASE_X="https://github.com/notif77/binary/raw/refs/heads/main/gsocket"
 [[ -n $GS_URL_BASE ]] && {
@@ -1639,7 +1640,7 @@ init_vars
 [[ -n "$GS_UNDO" ]] || [[ -n "$GS_CLEAN" ]] || [[ -n "$GS_UNINSTALL" ]] && uninstall
 
 init_setup
-# User supplied install-secret: X=MySecret bash -c "$(curl -fsSL https://gsocket.io/x)"
+# User supplied install-secret: X=MySecret bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
 [[ -n "$X" ]] && GS_SECRET_X="$X"
 
 if [[ -z $S ]]; then

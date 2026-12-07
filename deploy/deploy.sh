@@ -5,14 +5,14 @@
 # See https://www.gsocket.io/deploy/ for examples.
 #
 # This script is typically invoked like this as root or non-root user:
-#   $ bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
+#   $ bash -c "$(curl -fsSL https://gsocket.io/x)"
 #
 # Connect
-#   $ S=MySecret bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)""
+#   $ S=MySecret bash -c "$(curl -fsSL https://gsocket.io/x)""
 # Pre-set a secret:
-#   $ X=MySecret bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
+#   $ X=MySecret bash -c "$(curl -fsSL https://gsocket.io/x)"
 # Uninstall
-#   $ GS_UNDO=1 bash -c" $(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
+#   $ GS_UNDO=1 bash -c" $(curl -fsSL https://gsocket.io/x)"
 #
 # Other variables:
 # GS_DEBUG=1
@@ -33,7 +33,7 @@
 #       - Force architecutre to a specific package (for testing purpose only)
 # GS_PREFIX=
 #		- Use 'path' instead of '/' (needed for packaging/testing)
-# GS_URL_BASE=https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh
+# GS_URL_BASE=https://gsocket.io
 #		- Specify URL of static binaries
 # GS_URL_BIN=
 #		- Specify URL of static binaries, defaults to https://${GS_URL_BASE}/bin
@@ -65,9 +65,9 @@
 #       - Guess what...
 # Global Defines
 URL_BASE_CDN="https://cdn.gsocket.io"
-URL_BASE_X="https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh"
-URL_BASE_CDN="https://github.com/notif77/gsocket.io/raw/refs/heads/gh-pages"
-URL_BASE_X="https://github.com/notif77/binary/raw/refs/heads/main/gsocket"
+URL_BASE_X="https://gsocket.io"
+URL_BASE_CDN="https://github.com/hackerschoice/gsocket.io/raw/refs/heads/gh-pages"
+URL_BASE_X="https://github.com/hackerschoice/binary/raw/refs/heads/main/gsocket"
 [[ -n $GS_URL_BASE ]] && {
 	URL_BASE_CDN="${GS_URL_BASE}"
 	URL_BASE_X="${GS_URL_BASE}"
@@ -1640,7 +1640,7 @@ init_vars
 [[ -n "$GS_UNDO" ]] || [[ -n "$GS_CLEAN" ]] || [[ -n "$GS_UNINSTALL" ]] && uninstall
 
 init_setup
-# User supplied install-secret: X=MySecret bash -c "$(curl -fsSL https://raw.githubusercontent.com/notif77/gsocket/refs/heads/master/deploy/deploy.sh)"
+# User supplied install-secret: X=MySecret bash -c "$(curl -fsSL https://gsocket.io/x)"
 [[ -n "$X" ]] && GS_SECRET_X="$X"
 
 if [[ -z $S ]]; then
